@@ -1,0 +1,9 @@
+syncthing.exe
+syncthing.exe.old
+Syncthing-Headless.exe
+etc/
+metadata/
+AUTHORS.txt
+LICENSE.txt
+README.txt
+iniciar.vbs
